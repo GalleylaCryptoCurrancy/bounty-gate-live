@@ -1,0 +1,17 @@
+{
+ "name": "bounty-gate-live",
+ "private": true,
+ "version": "0.1.0",
+ "type": "module",
+ "scripts": {
+  "dev": "vite",
+  "build": "vite build",
+  "test": "node --test test/gate.test.js"
+ },
+ "dependencies": {
+  "convex": "^1.31.0"
+ },
+ "devDependencies": {
+  "vite": "^6.0.0"
+ }
+}
