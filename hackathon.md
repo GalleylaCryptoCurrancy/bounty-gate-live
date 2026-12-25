@@ -28,3 +28,4 @@ Years of bounty hunting compressed into one gate: scope-before-recon,
 escrow-or-goodwill, stake = trap, payer track record. Deterministic on
 purpose — same page, same verdict, reasons shown. Convex makes the board
 a shared live surface instead of a static report.
+- Dec 25: hardening pass — negation-aware gate signals ("no KYC / no deposit / no card" no longer trigger traps; bare "bounty"/"stakeholders" no longer fake a reward/stake), public-URL validation in `analyze`, safe link rendering, cached-verdict feedback + scroll-to-card, one agree-vote per browser. Tests 6 → 8.

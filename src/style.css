@@ -42,3 +42,4 @@ li.ok b{color:#3ddc84}li.bad b{color:#ff6b6b}li.meh b{color:#8b96b0}
 padding:6px 14px;cursor:pointer}.vote:hover{border-color:#3ddc84;color:#3ddc84}
 .empty{color:#8b96b0}
 footer{margin-top:44px;color:#66738f;font-size:13px;line-height:1.6}
+p.ok{color:#3ddc84}

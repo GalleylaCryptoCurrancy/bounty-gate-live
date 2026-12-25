@@ -34,3 +34,18 @@ test("score clamped 0..100", () => {
   const r = evaluateGate(GOOD + " escrow $1,000,000 deadline Jan 1");
   assert.ok(r.score <= 100 && r.score >= 0);
 });
+
+test("negations do not trigger traps: no KYC / no deposit / no card", () => {
+  const r = evaluateGate("Prize pool $5,000. No KYC, no deposit, free to enter, no credit card required. Deadline Jan 5, in scope: api.");
+  const byId = Object.fromEntries(r.signals.map(s => [s.id, s]));
+  assert.equal(byId.kyc.hit, false);
+  assert.equal(byId.stake.hit, false);
+  assert.equal(byId.card.hit, false);
+  assert.equal(byId.reward.hit, true);
+});
+test("bare word bounty/stakeholders is not a reward or a stake trap", () => {
+  const r = evaluateGate("Our bounty program thanks its stakeholders. Rules and eligibility apply.");
+  const byId = Object.fromEntries(r.signals.map(s => [s.id, s]));
+  assert.equal(byId.reward.hit, false);
+  assert.equal(byId.stake.hit, false);
+});

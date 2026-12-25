@@ -7,6 +7,14 @@ Paste any bounty / hackathon / grant URL → the program page is scraped
 lands on a live board every visitor sees update in real time (Convex).
 No signup, no LLM vibes: judgment in code, reasons on the card.
 
+**Live:** https://galleylacryptocurrancy.github.io/bounty-gate-live/
+
+## Try it in 10 seconds
+1. Click **BUILD BREAK itself** — the hackathon's own page, gated live.
+2. Paste any program you are considering and **RUN THE GATE**; the verdict
+   card lands on the board for every visitor at once (open a second tab).
+3. Read the per-signal reasons, then vote **▲ agree** if the gate is right.
+
 ## The gate (fixed weights, `src/gate.js`)
 | Signal | Points | Why |
 |---|---|---|
@@ -37,7 +45,7 @@ reason on the card. Same page in → same score out (tested).
 npm install
 npx convex dev          # backend (anonymous local or your account)
 npm run dev             # frontend
-npm test                # gate engine tests (6)
+npm test                # gate engine tests (8)
 ```
 
 ## Honest limits
