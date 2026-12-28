@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bounty Gate Live — paste a bounty URL, get the verdict</title>
+<meta name="description" content="Paste any bounty or hackathon URL: Firecrawl scrapes the program, a deterministic gate scores payer, escrow, scope, KYC and stake traps, and the verdict lands on a Convex live board.">
+<meta property="og:title" content="Bounty Gate Live — most bounties never pay">
+<meta property="og:description" content="Paste a program URL, get a GAS / CHECK / SKIP verdict with a printed reason per signal, live for every visitor.">
+<meta property="og:type" content="website">  <script type="module" crossorigin src="./assets/index-q_J5Kx1_.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-tMoO1UwV.css">
+</head>
+<body>
+<header>
+  <div class="logo">⛩️ BOUNTY GATE <span>LIVE</span></div>
+  <div class="live-dot" id="conn">● connecting…</div>
+</header>
+<main>
+  <section class="hero">
+    <h1>Most bounties never pay.<br><em>This gate tells you in 10 seconds.</em></h1>
+    <p class="sub">Paste any bounty or hackathon URL. Firecrawl scrapes the program,
+    a deterministic gate engine scores payer, escrow, scope, KYC and stake traps —
+    and the verdict lands on a live board every visitor sees move in real time.
+    No signup. Judgment in code, not vibes.</p>
+    <form id="form">
+      <input id="url" type="url" required placeholder="https://… program / bounty / hackathon URL" autocomplete="off">
+      <button id="go">RUN THE GATE →</button>
+    </form>
+    <div class="chips">Try one:
+      <button data-url="https://luma.com/convex-h7da">BUILD BREAK itself</button>
+      <button data-url="https://immunefi.com/bug-bounty/">Immunefi</button>
+      <button data-url="https://hackenproof.com/programs">HackenProof</button>
+    </div>
+    <p class="err" id="err"></p>
+  </section>
+  <section>
+    <h2>Live gate board <small>— newest first, updates for everyone instantly (Convex)</small></h2>
+    <div id="board" class="board"><p class="empty">No verdicts yet. Run the first gate ↑</p></div>
+  </section>
+  <footer>Built for BUILD BREAK with Convex (realtime board) + Firecrawl (scrape).
+  Score = fixed-weight signals over the program's own page. Not financial advice —
+  a gate, not a guarantee.</footer>
+</main>
+</body></html>
